@@ -54,6 +54,17 @@ whole slice of the sky came out wrong. Anvil now solves every region at once, so
 
 For Moore, Anvil and Py-ART both find the same peak, 135 mph toward the radar, in the same gate.
 
+## Making it true
+
+A radar picture can look right and still be wrong. So we spent a long stretch on research and checking.
+
+We read the NWS's public documents on how the radar data is laid out. Storm motion and KDP follow methods from published
+papers: Bunkers (2000) and Ryzhkov (2005).
+
+Then we tested the results. On 4.35 million velocity gates, Anvil matched Py-ART 99.6% of the time. We also compared our
+storm motion with how rotating storms really moved in 31 past radar loops. The typical miss was 11 knots using the
+radar's tracked storm cells, and 20 knots using the Bunkers estimate. That's why Anvil uses the tracked cells first.
+
 ## V2: one program, start to finish
 
 In December 2026, Anvil got its own map engine, written in C# and Direct3D. The web page was no longer in the way, and
