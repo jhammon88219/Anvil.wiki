@@ -9,6 +9,7 @@ It's free, open source and still being built.
 ## Where to go
 
 - **[Anvil's Radar Engine](https://github.com/jhammon88219/Anvil/wiki/Anvil%27s-Radar-Engine):** how Anvil came to decode its own radar, including the parts that went wrong.
+- **[Past events in the Atlas](https://github.com/jhammon88219/Anvil/wiki/Anvil%27s-built-in-past-events-%28in-the-Anvil-Atlas%29):** the 23 past storms that come with Anvil, ready to replay.
 - **[README](https://github.com/jhammon88219/Anvil#readme):** screenshots, what Anvil does and the numbers behind it.
 - **[Build and run](https://github.com/jhammon88219/Anvil#build-and-run):** there's no installer yet, so this is how to
   get it running.
